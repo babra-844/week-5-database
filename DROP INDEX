@@ -1,0 +1,2 @@
+-- Question 1: Drop the index IdxPhone from the customers table
+DROP INDEX IdxPhone ON customers;
