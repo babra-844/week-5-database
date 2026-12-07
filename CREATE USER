@@ -1,0 +1,3 @@
+-- Question 2: Create user bob restricted to localhost
+CREATE USER 'bob'@'localhost'
+IDENTIFIED BY 'S$cu3r3!';
